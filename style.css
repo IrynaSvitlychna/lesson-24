@@ -1,0 +1,19 @@
+h2 {
+  font-size: 44px;
+  text-align: center;
+  margin: 100px;
+}
+
+em {
+  color: aqua;
+}
+
+span {
+  color: lightseagreen;
+}
+
+p {
+  font-size: 24px;
+  width: 1000px;
+  margin-left: 200px;
+}
